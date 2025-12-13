@@ -12,3 +12,14 @@
 # Other temporary files
 *.tmp
 *.bak
+
+# Eclipse specific files
+.classpath
+.project
+.settings/
+
+# Build directories
+bin/
+target/
+out/
+
